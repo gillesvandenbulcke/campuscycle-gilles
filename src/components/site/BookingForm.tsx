@@ -85,7 +85,7 @@ function RepairChoice({ repairs }: { repairs: BookingFormProps['repairs'] }) {
   return (
     <fieldset className="grid gap-3">
       <legend className="mb-1 font-semibold">
-        Repairs <span className="font-normal text-ink-soft">(optional)</span>
+        Repairs <span className="font-normal text-ink-soft">(optional: you can also choose at the clinic)</span>
       </legend>
       {repairs.map((repair) => {
         // To show each repair's price too, replace the line under this comment with this line:
